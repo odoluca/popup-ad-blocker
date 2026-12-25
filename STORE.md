@@ -34,3 +34,7 @@ Filters by The EasyList authors (easylist.to), used under GPLv3 / CC BY-SA 3.0. 
 **Remote code:** No. All code and filters are included in the package.
 
 **Data use:** Collects no user data.
+
+**Privacy policy:** https://odoluca.github.io/popup-ad-blocker/
+
+**Screenshots:** the three PNG files in `store/`.

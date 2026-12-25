@@ -4,9 +4,9 @@ A Manifest V3 Chrome extension that blocks ads, trackers, ad popups and click-hi
 
 ## Install
 
-1. Open `chrome://extensions`.
-2. Turn on **Developer mode** (top right).
-3. Click **Load unpacked** and choose this folder.
+1. Download the zip from the [latest release](https://github.com/odoluca/popup-ad-blocker/releases/latest) and extract it to a folder you will keep.
+2. Open `chrome://extensions` and turn on **Developer mode** (top right).
+3. Click **Load unpacked** and choose the extracted folder.
 4. Reload any tabs that were already open.
 
 The toolbar button has a switch for all sites and one for the current site.
@@ -51,7 +51,7 @@ This runs Chrome with temporary profiles against local pages, one per test group
 
 1. Update the filters and raise `version` in `manifest.json`.
 2. Run the tests, then `node tools/package.mjs`.
-3. Upload the zip from `dist/` in the [developer dashboard](https://chrome.google.com/webstore/devconsole). The listing text is in `STORE.md`.
+3. Upload the zip from `dist/` in the [developer dashboard](https://chrome.google.com/webstore/devconsole). The listing text is in `STORE.md` and the screenshots are in `store/`.
 
 ## Limits
 

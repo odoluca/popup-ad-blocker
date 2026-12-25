@@ -1,0 +1,27 @@
+:root { color-scheme: light dark; --line: light-dark(#dadce0, #46484c); --muted: light-dark(#5f6368, #a8abb0); --on: light-dark(#b3261e, #f2746b); }
+body { width: 270px; margin: 0; padding: 6px 16px 14px; font: 14px/1.4 system-ui, sans-serif; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
+.row span { min-width: 0; }
+.row strong { display: block; font-weight: 600; }
+.row small { display: block; color: var(--muted); overflow-wrap: anywhere; }
+.row:has(input:disabled) { opacity: .55; cursor: default; }
+input { appearance: none; flex: none; width: 38px; height: 22px; margin: 0; border-radius: 11px; background: var(--muted); position: relative; cursor: inherit; transition: background .15s; }
+input::before { content: ""; position: absolute; inset: 3px auto auto 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: translate .15s; }
+input:checked { background: var(--on); }
+input:checked::before { translate: 16px 0; }
+input:focus-visible { outline: 2px solid var(--on); outline-offset: 2px; }
+dl { display: grid; grid-template-columns: 1fr 1fr; margin: 14px 0 0; }
+dt { color: var(--muted); font-size: 12px; }
+dd { margin: 0; font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+button { font: inherit; color: inherit; background: none; border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+button:hover:enabled { border-color: var(--muted); }
+button:disabled { opacity: .55; cursor: default; }
+button:focus-visible { outline: 2px solid var(--on); outline-offset: 2px; }
+#pick { width: 100%; margin-top: 14px; padding: 7px; }
+h2 { margin: 14px 0 4px; font-size: 12px; font-weight: 400; color: var(--muted); }
+ul { margin: 0; padding: 0; list-style: none; max-height: 160px; overflow-y: auto; }
+li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 4px 0; }
+li span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+li button { flex: none; padding: 2px 9px; font-size: 12px; }
+#status { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+#status:empty { display: none; }

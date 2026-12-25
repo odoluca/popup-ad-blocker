@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Popup & Ad Blocker",
+  "version": "1.2.0",
+  "description": "Blocks ads, ad popups and click-hijacking overlays. Everything runs locally; no data leaves your browser.",
+  "minimum_chrome_version": "121",
+  "permissions": ["declarativeNetRequest", "storage", "scripting", "webNavigation", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "ads", "enabled": true, "path": "generated/rules.json" }]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/popup-guard.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_origin_as_fallback": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/bridge.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_origin_as_fallback": true
+    }
+  ],
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png" }
+  },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}

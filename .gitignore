@@ -1,0 +1,4 @@
+# Written by Chrome when it loads the extension
+_metadata/
+# Built by tools/package.mjs
+dist/

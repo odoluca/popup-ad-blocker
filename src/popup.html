@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Popup &amp; Ad Blocker</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <label class="row">
+    <span><strong>Ad blocking</strong><small>On all sites</small></span>
+    <input type="checkbox" role="switch" id="enabled">
+  </label>
+  <label class="row" id="site-row">
+    <span><strong>Block on this site</strong><small id="host"></small></span>
+    <input type="checkbox" role="switch" id="site">
+  </label>
+  <label class="row">
+    <span><strong>Strict mode</strong><small>Stop this site opening any other site</small></span>
+    <input type="checkbox" role="switch" id="strict">
+  </label>
+  <dl>
+    <div><dt>Ads blocked</dt><dd id="ads">0</dd></div>
+    <div><dt>Popups blocked</dt><dd id="popups">0</dd></div>
+  </dl>
+  <button id="pick">Hide a box on this page</button>
+  <section id="hidden-boxes" hidden>
+    <h2>Hidden on this site</h2>
+    <ul id="boxes"></ul>
+  </section>
+  <p id="status" role="status"></p>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

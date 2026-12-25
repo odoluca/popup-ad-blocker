@@ -1,0 +1,8 @@
+The files in generated/ are converted from EasyList and EasyPrivacy by
+The EasyList authors (https://easylist.to/), with a few filters added.
+
+EasyList and EasyPrivacy are dual licensed under the GNU General Public
+License version 3 or later, and Creative Commons Attribution-ShareAlike 3.0
+Unported or later. The converted files are available under the same terms.
+  https://www.gnu.org/licenses/gpl-3.0.html
+  https://creativecommons.org/licenses/by-sa/3.0/
